@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .env
 data/raw/
+data/mods.json/
 data/analysis/
 *.parquet
 *.sqlite
