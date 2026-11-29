@@ -1,6 +1,6 @@
 # Empirical Analysis of Minecraft Mod Popularity & Ecosystem Maintenance
 
-Reproducible research package for studying mod popularity, loader/version fragmentation, and ecosystem maintenance across Minecraft releases and loaders.
+An empirical, reproducible study of Minecraft mod popularity, loader/version fragmentation, dependency networks, and long-term ecosystem maintenance across Forge, Fabric, NeoForge, and Quilt. The project combines Modrinth, CurseForge, and GitHub metadata into transparent metrics, statistical tests, and publication-ready visualizations.
 
 > **Current status:** exploratory pipeline validated with a preliminary Modrinth-only sample of 150 projects. The current snapshot is not yet a complete cross-platform benchmark: CurseForge and GitHub enrichment are pending, and version-lag estimates require per-release history collection.
 
