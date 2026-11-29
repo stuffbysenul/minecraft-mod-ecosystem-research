@@ -4,6 +4,10 @@ Reproducible research package for studying mod popularity, loader/version fragme
 
 > **Current status:** exploratory pipeline validated with a preliminary Modrinth-only sample of 150 projects. The current snapshot is not yet a complete cross-platform benchmark: CurseForge and GitHub enrichment are pending, and version-lag estimates require per-release history collection.
 
+## Read the report online
+
+You can read the full research report directly in GitHub without cloning or downloading this repository: **[Open the report](report.md)**. The report contains the research questions, API methodology, metric definitions, statistical analysis plan, expected findings, threats to validity, and reproducibility instructions.
+
 ## Research questions
 
 1. How do loader/version fragmentation, adoption lag, and multi-loader support relate to download velocity?
